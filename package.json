@@ -1,0 +1,14 @@
+{
+  "name": "okk-bot",
+  "version": "3.0.0",
+  "description": "Delta Bot Türkçe kapsamlı Discord yönetim botu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.1"
+  }
+}
